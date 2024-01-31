@@ -17,7 +17,7 @@ Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge 
 3. Connect a 330-ohm resistor to GND and connect the other terminal to a free wire. Connect another free wire to GND.
 4. Set the board of Arduino Sketch to NodeMCU 1.0 (ESP-12E Module).
 5. Put the microcontroller into programming mode by holding the free GND wire on the pin of the WiFi module, that is closest to the pin that says Rx on the Stingray. Insert the free wire coming from the 330-ohm resistor into D4. Wait 2 seconds. Remove the free GND wire from the WiFi module followed by removing the wire from D4.
-6. Set the ipAd1 to ipAd4 int variables to serve as the 'Device ID' and the homepage of the Stingray WF1.0 microcontroller.  E.g. The code: 
+6. Set the ipAd1 to ipAd4 int variables in the [[Default Stingray WF1.0 OTA File|Default-Stingray-WF1.0-OTA-File]] to serve as the 'Device ID' and the homepage of the Stingray WF1.0 microcontroller.  E.g. The code: 
 ```c++
 int ipAd1=192;
 int ipAd1=168;
@@ -26,7 +26,7 @@ int ipAd1=12;
 ```
 will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Stingray WF1.0 microcontroller to `http://192.168.4.12/`.
 
-7. Upload the [[Default Stingray WF1.0 OTA File|Default-Stingray-WF1.0-OTA-File]] code.
+7. Compile and upload the Default Stingray WF1.0 OTA File to Stringray WF1.0 microcontroller.
 ## Setting Up the Stingray Module to Upload Code to the Microcontroller
 1. Using a phone, tablet, or computer, scan the WiFi network for wireless access points. A Stingray should be visible. Click it and connect to it.
 2. In a browser, enter the provided IP address of the Stingray.
