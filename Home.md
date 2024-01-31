@@ -11,3 +11,24 @@ Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge 
 4. Open Netbeans IDE 8.2.
 5. Find the project at /home/maurus/Documents/ServerPrograms
 6. Click Run Project.
+## Uploading the OTA program to a new Stingray WF1.0 with an Arduino UNO
+1. Connect an Arduino UNO to a computer and upload a sketch with an empty setup and loop method.
+2. Connect the GND of the Arduino to the GND of the Stingray. Connect Tx of the Arduino to Tx of the Stingray and connect Rx of the Arduino to the Rx of the Stingray.
+3. Connect a 330-ohm resistor to GND and connect the other terminal to a free wire. Connect another free wire to GND.
+4. Set the board of Arduino Sketch to NodeMCU 1.0 (ESP-12E Module).
+5. Put the microcontroller into programming mode by holding the free GND wire on the pin of the WiFi module, that is closest to the pin that says Rx on the Stingray. Insert the free wire coming from the 330-ohm resistor into D4. Wait 2 seconds. Remove the free GND wire from the WiFi module followed by removing the wire from D4.
+6. Upload the [OTA File](https://advancedfunctions.co/stingray/OTAFile.txt) code.
+## Setting Up the Stingray Module to Upload Code to the Microcontroller
+1. Using a phone, tablet, or computer, scan the WiFi network for wireless access points. A Stingray should be visible. Click it and connect to it.
+2. In a browser, enter the provided IP address of the Stingray.
+3. Enter the SSID of the hotspot to give the Stingray access to the internet.
+## Programming the microcontroller
+1. Go to the [Stingray Browser Compiler](http://24.206.15.96:8080/arduinoOTACompiler/)
+2. Enter the provided IP address of the Stingray in 'Device ID'
+3. Paste or write code that would have been written for Arduino Sketch.
+4. Click the checkbox to set the mode of upload. Note: on automatic upload, the code 'freezes' every 5 seconds to poll for updates.
+5. Click 'Compile and Upload'.
+6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. Note: if the code is incorrect, it will not compile.
+7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
+## Schematics
+https://advancedfunctions.co/stingray/stingrayWF1.0Schematics.png
