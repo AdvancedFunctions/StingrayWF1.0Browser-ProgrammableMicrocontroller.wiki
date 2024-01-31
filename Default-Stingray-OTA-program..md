@@ -1,3 +1,4 @@
+```c++
 #include <EEPROM.h>
 #include <ESP8266WiFi.h>
 #include <ESP8266httpUpdate.h>
@@ -221,3 +222,4 @@ void setupAccessPoint() {
   WiFi.softAPIP();
   server.begin();
 }
+```
