@@ -1,20 +1,25 @@
 ```c++
+int ipAd1=192;
+int ipAd2=168;
+int ipAd3=4;
+int ipAd4=87;
+
 #include <EEPROM.h>
 #include <ESP8266WiFi.h>
 #include <ESP8266httpUpdate.h>
 #include <ESP8266HTTPClient.h>
 #include <ESP8266WebServer.h>
 
-String accessPointSsid = "Stingray-0000";
+String accessPointSsid = "Stingray "+String(ipAd1)+"."+String(ipAd2)+"."+String(ipAd3)+"."+String(ipAd4);
 String accessPointPassword = "11111111";
-String deviceName = "thisDevice";
+String deviceName = String(ipAd1)+"."+String(ipAd2)+"."+String(ipAd3)+"."+String(ipAd4);
 String ssidEntered;
 String passwordEntered;
 String compiledFileHeader;
 WiFiClient clientInfo;
 
 
-IPAddress local_IP(192, 168, 4, 22);
+IPAddress local_IP(ipAd1, ipAd2, ipAd3, ipAd4);
 IPAddress gateway(192, 168, 4, 9);
 IPAddress subnet(255, 255, 255, 0);
 
@@ -95,11 +100,7 @@ void checkForNewCompiledFileAndUpload() {
   }
 
 
-
-
-
 }
-
 /**
    Set which page to load from ESP8266
 */
@@ -204,7 +205,6 @@ void getUpdateHeaderFromEEPROM() {
   }
   delay(100);
 }
-
 
 
 void connectToHotspot() {
