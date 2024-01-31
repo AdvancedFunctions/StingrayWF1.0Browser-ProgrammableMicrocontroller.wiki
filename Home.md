@@ -1,7 +1,7 @@
 # Stingray WF 1.0 Browser-Programmable WiFi Microcontroller Manual
 ![Stingray WF 1.0 Browser-Programmable WiFi Microcontroller](https://advancedfunctions.co/stingray/stingrayWF1.0.png)
 ## Overview
-This microcontroller is programmable using any browser. The microcontroller also comes with its own on-board battery and battery charger that provides both 5V and 3.3V, eliminating the need for external power sources.
+The microcontroller is programmable using any browser. The microcontroller also comes with its own on-board battery and battery charger that provides both 5V and 3.3V, eliminating the need for external power sources.
 ## Charging
 Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge Switch' to 'ON'. The 'Charging LED' indicator will light red, while the 'Fully Charged LED' will remain off. Once fully charged, the 'Fully Charged LED' indicator will light green, and the 'Charging LED' will turn off. Set the 'Charge Switch' to 'OFF' to power the microcontroller with its onboard battery. (Note: the microcontroller may be used during charging.)
 ## Turning on the server
@@ -20,9 +20,9 @@ Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge 
 6. Set the ipAd1 to ipAd4 int variables in the [[Default Stingray WF1.0 OTA File|Default-Stingray-WF1.0-OTA-File]] to serve as the 'Device ID' and the homepage of the Stingray WF1.0 microcontroller. E.g., The code:
 ```c++
 int ipAd1=192;
-int ipAd1=168;
-int ipAd1=4;
-int ipAd1=12;
+int ipAd2=168;
+int ipAd3=4;
+int ipAd4=12;
 ```
 will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Stingray WF1.0 microcontroller to `http://192.168.4.12/`.
 
@@ -40,4 +40,4 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. Note: if the code is incorrect, it will not compile.
 7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
 ## Schematics
-https://advancedfunctions.co/stingray/stingrayWF1.0Schematics.png
+![Stingray WF 1.0 Browser-Programmable WiFi Microcontroller](https://advancedfunctions.co/stingray/stingrayWF1.0Schematics.png)
