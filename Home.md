@@ -17,7 +17,7 @@ Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge 
 3. Connect a 330-ohm resistor to GND and connect the other terminal to a free wire. Connect another free wire to GND.
 4. Set the board of Arduino Sketch to NodeMCU 1.0 (ESP-12E Module).
 5. Put the microcontroller into programming mode by holding the free GND wire on the pin of the WiFi module, that is closest to the pin that says Rx on the Stingray. Insert the free wire coming from the 330-ohm resistor into D4. Wait 2 seconds. Remove the free GND wire from the WiFi module followed by removing the wire from D4.
-6. Upload the [[Default Stingray WF1.0 OTA File|Default-Stingray-OTA-File]] code.
+6. Upload the [[Default Stingray WF1.0 OTA File|Default-Stingray-WF1.0-OTA-File]] code.
 ## Setting Up the Stingray Module to Upload Code to the Microcontroller
 1. Using a phone, tablet, or computer, scan the WiFi network for wireless access points. A Stingray should be visible. Click it and connect to it.
 2. In a browser, enter the provided IP address of the Stingray.
