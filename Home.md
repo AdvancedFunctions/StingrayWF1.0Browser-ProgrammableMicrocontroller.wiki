@@ -7,7 +7,7 @@ Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge 
 ## Turning on the server
 1. Plug an Ethernet cable into the computer for fast internet.
 2. Go to http://192.168.0.1 and enter the credentials found at the back of the fiber optics router.
-3. Click Application | Port Forwarding (WAN: 8080~8080 LAN: 8080~8080 | Go to terminal on Linux and enter hostname -I to get the first address as the IP address) | Click Enable Mapping
+3. Click Application | Port Forwarding (WAN: 8080-8080 LAN: 8080-8080 | Go to terminal on Linux and enter hostname -I to get the first address as the IP address) | Click Enable Mapping
 4. Open Netbeans IDE 8.2.
 5. Find the project at /home/maurus/Documents/ServerPrograms
 6. Click Run Project.
