@@ -26,7 +26,7 @@ int ipAd1=12;
 ```
 will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Stingray WF1.0 microcontroller to `http://192.168.4.12/`.
 
-7. Compile and upload the Default Stingray WF1.0 OTA File to Stringray WF1.0 microcontroller.
+7. Compile and upload the Default Stingray WF1.0 OTA File to the Stingray WF1.0 microcontroller.
 ## Setting Up the Stingray Module to Upload Code to the Microcontroller
 1. Using a phone, tablet, or computer, scan the WiFi network for wireless access points. A Stingray should be visible. Click it and connect to it.
 2. In a browser, enter the provided IP address of the Stingray.
