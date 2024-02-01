@@ -19,4 +19,4 @@ void loop()
 }
 ```
 > [!TIP]
-> If the program doesn't seem to work, you may need to refresh the Stingray Browser Compiler page and try again.
+> If the program doesn't seem to work, you may need to refresh the 'Stingray Browser Compiler' page and try again.
