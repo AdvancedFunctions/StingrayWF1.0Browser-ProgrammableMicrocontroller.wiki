@@ -4,7 +4,7 @@
 The microcontroller is programmable using any browser. The microcontroller also comes with its own on-board battery and battery charger that provides both 5V and 3.3V, eliminating the need for external power sources.
 ## Charging
 Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge Switch' to 'ON'. The 'Charging LED' indicator will light red, while the 'Fully Charged LED' will remain off. Once fully charged, the 'Fully Charged LED' indicator will light green, and the 'Charging LED' will turn off. Set the 'Charge Switch' to 'OFF' to power the microcontroller with its onboard battery. 
-`[!TIP]`
+`**TIP**`
 Note: the microcontroller may be used during charging.
 ## Turning on the server
 1. Plug an Ethernet cable into the computer for fast internet.
