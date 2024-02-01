@@ -6,13 +6,6 @@ The microcontroller is programmable using any browser. The microcontroller also 
 Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge Switch' to 'ON'. The 'Charging LED' indicator will light red, while the 'Fully Charged LED' will remain off. Once fully charged, the 'Fully Charged LED' indicator will light green, and the 'Charging LED' will turn off. Set the 'Charge Switch' to 'OFF' to power the microcontroller with its onboard battery. 
 > [!Tip]
 > The microcontroller may be used during charging.
-## Turning on the server
-1. Plug an Ethernet cable into the computer for fast internet.
-2. Go to http://192.168.0.1/ and enter the credentials found at the back of the fiber optics router.
-3. Click Application | Port Forwarding (WAN: 8080-8080 LAN: 8080-8080 | Go to terminal on Linux and enter hostname -I to get the first address as the IP address) | Click Enable Mapping
-4. Open Netbeans IDE 8.2.
-5. Find the project at /home/maurus/Documents/ServerPrograms
-7. Click Run Project.
 ## Uploading the OTA program to a new Stingray WF1.0 with an Arduino UNO
 1. Connect an Arduino UNO to a computer and upload a sketch with an empty setup and loop method.
 2. Connect the GND of the Arduino to the GND of the Stingray. Connect Tx of the Arduino to Tx of the Stingray and connect Rx of the Arduino to the Rx of the Stingray.
