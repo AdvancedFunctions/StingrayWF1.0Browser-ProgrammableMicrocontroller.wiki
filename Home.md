@@ -41,7 +41,9 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 > [!IMPORTANT]
 > On automatic upload, the code 'freezes' every 5 seconds to poll for updates.
 5. Click 'Compile and Upload'.
-6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. Note: if the code is incorrect, it will not compile.
+6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. 
+> [!WARNING]
+> If the code is incorrect, it will not compile.
 7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
 ## Schematics
 ![Stingray WF 1.0 Browser-Programmable WiFi Microcontroller](https://advancedfunctions.co/stingray/stingrayWF1.0Schematics.png)
