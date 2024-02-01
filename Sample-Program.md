@@ -18,5 +18,5 @@ void loop()
   delay(1000); // Wait for 1000 millisecond(s)
 }
 ```
-# Troubleshooting
-If the program doesn't seem to work, you may need to refresh the Stingray Browser Compiler page and try again.
+> [!TIP]
+> If the program doesn't seem to work, you may need to refresh the Stingray Browser Compiler page and try again.
