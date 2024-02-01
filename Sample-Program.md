@@ -3,7 +3,7 @@ This program will cause the on-board LED connected to D5 to blink every second. 
 # Program
 Copy and paste this code into the [Stingray Browser Compiler](http://24.206.15.96:8080/arduinoOTACompiler/).
 > [!TIP]
-> If the program doesn't seem to work, you may need to refresh the 'Stingray Browser Compiler' page and try again.
+> If the 'Blink Program' doesn't seem to work, you may need to refresh the 'Stingray Browser Compiler' page and try again.
 ```c++
 // C++ code
 //
