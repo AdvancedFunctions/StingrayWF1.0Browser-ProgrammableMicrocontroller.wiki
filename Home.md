@@ -4,7 +4,8 @@
 The microcontroller is programmable using any browser. The microcontroller also comes with its own on-board battery and battery charger that provides both 5V and 3.3V, eliminating the need for external power sources.
 ## Charging
 Simply plug a USB Micro B plug into the micro-controller and switch the 'Charge Switch' to 'ON'. The 'Charging LED' indicator will light red, while the 'Fully Charged LED' will remain off. Once fully charged, the 'Fully Charged LED' indicator will light green, and the 'Charging LED' will turn off. Set the 'Charge Switch' to 'OFF' to power the microcontroller with its onboard battery. 
-(Note: the microcontroller may be used during charging.)
+> [!Tip]
+> The microcontroller may be used during charging
 ## Turning on the server
 1. Plug an Ethernet cable into the computer for fast internet.
 2. Go to http://192.168.0.1/ and enter the credentials found at the back of the fiber optics router.
@@ -36,7 +37,9 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 1. Go to the [Stingray Browser Compiler](http://24.206.15.96:8080/arduinoOTACompiler/)
 2. Enter the provided IP address of the Stingray in 'Device ID'.
 3. Paste or write code that would have been written for Arduino Sketch.
-4. Click the checkbox to set the mode of upload. Note: on automatic upload, the code 'freezes' every 5 seconds to poll for updates.
+4. Click the checkbox to set the mode of upload. 
+> [!IMPORTANT]
+> On automatic upload, the code 'freezes' every 5 seconds to poll for updates.
 5. Click 'Compile and Upload'.
 6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. Note: if the code is incorrect, it will not compile.
 7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
