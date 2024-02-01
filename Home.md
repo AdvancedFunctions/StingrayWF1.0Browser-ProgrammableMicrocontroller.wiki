@@ -45,7 +45,7 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 > [!WARNING]
 > If the code is incorrect, it will not compile.
 7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
-> [!TIP]
+> [!IMPORTANT]
 > If the compiled file is not uploading, you may need to refresh the 'Stingray Browser Compiler' page and try again.
 ## Schematics
 ![Stingray WF 1.0 Browser-Programmable WiFi Microcontroller](https://advancedfunctions.co/stingray/stingrayWF1.0Schematics.png)
