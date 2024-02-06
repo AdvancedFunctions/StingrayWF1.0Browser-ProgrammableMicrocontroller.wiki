@@ -27,7 +27,7 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 2. In a browser, enter the provided IP address of the Stingray.
 3. Enter the SSID of the hotspot to give the Stingray access to the internet.
 ## Programming the microcontroller
-1. Go to the [Stingray Browser Compiler](http://24.206.15.96:8080/arduinoOTACompiler/)
+1. Go to the [Stingray Browser Compiler](http://localhost:8080/stingrayOTACompiler/).
 2. Enter the provided IP address of the Stingray in 'Device ID'.
 3. Paste or write code that would have been written for Arduino Sketch.
 4. Click the checkbox to set the mode of upload. 
