@@ -7,7 +7,7 @@ This program will cause the on-board LED connected to D5 to blink every second. 
 > [!Note]
 > The average time taken for 5 Stingrays to connect to an iPad was 2.14 minutes, with the longest connection time being 4.25 minutes. 
 4. In the address bar of an internet browser, enter the IP address written on the device in your possession.  
-5. 
+5. Enter the SSID and Password of the hotspot providing the internet.
 # Blink Program
 Copy and paste this code into the [Stingray Browser Compiler](http://24.206.15.96:8080/stingrayOTACompiler/).
 ```c++
