@@ -3,9 +3,11 @@ This program will cause the on-board LED connected to D5 to blink every second. 
 # Connecting The Stingray To The Internet
 1. Set the 'Charging Switch' to OFF.
 2. Open a phone, computer, or tablet and search for the Stingray Access Point that has the same IP address written on the device in your possession.
-3. Connect to this network.
+3. Connect to this network. The words "Weak Security" may appear once the connecting process has started, while a spinner icon spins. Once connected, there should be a clear indication of connectivity, such as a blue check mark.
 > [!Note]
-> The average time taken for 5 Stingrays to connect to an iPad was 2.14 minutes. The phone, computer, or tablet should clearly indicate that it is connected to the Stingray Access Point, e.g., a blue check mark next to the Access Point in the Wifi Settings.
+> The average time taken for 5 Stingrays to connect to an iPad was 2.14 minutes, with the longest connection time being 4.25 minutes. 
+4. In the address bar of an internet browser, enter the IP address written on the device in your possession.  
+5. 
 # Blink Program
 Copy and paste this code into the [Stingray Browser Compiler](http://24.206.15.96:8080/stingrayOTACompiler/).
 ```c++
