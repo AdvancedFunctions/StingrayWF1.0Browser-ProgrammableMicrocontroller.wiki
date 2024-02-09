@@ -10,7 +10,7 @@ This guide illustrates the process to enable the on-board LED on your Stingray d
 4. Provide the SSID and password for a Wi-Fi network to establish internet connectivity.
 
 > [!Tip] 
-> For optimal performance, connect your Stingray to a Wi-Fi network with fewer connected devices, such as a smartphone's hotspot. This can help minimize potential network congestion.
+> For optimal performance, connect your Stingray to a Wi-Fi network with fewer connected devices, such as a smartphone's hotspot. This can help avoid potential network issues.
 
 # Blink Program
 Copy and paste this code into the [Stingray Browser Compiler](http://24.206.15.96:8080/stingrayOTACompiler/).
