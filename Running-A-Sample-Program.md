@@ -1,13 +1,17 @@
-# Overview
-This program will cause the on-board LED connected to D5 to blink every second. No additional components are required.
-# Connecting The Stingray To The Internet
-1. Set the 'Charging Switch' to OFF.
-2. Open a phone, computer, or tablet and search for the Stingray access point that has the same IP address as the device in your possession. 
- Click it!
-3. Once connected to the Stingray access point, enter the IP address of the device in your possession into your browser's address bar.
-4. Enter the SSID and password of a hotspot providing the internet.
-> [!Tip]
-> Due to variations in networks, it is recommended that you connect the Stingray to a network with few devices e.g. a phone's hotspot.
+# Instructions for Blinking the On-Board LED
+
+## Overview
+This guide illustrates the process to enable the on-board LED on your Stingray device to blink at one-second intervals. No additional components are required for this task.
+
+## Connecting Your Stingray to the Internet
+1. Ensure that the 'Charging Switch' is set to the OFF position.
+2. Using a smartphone, computer, or tablet, locate and connect to the Stingray access point with the same IP address as your device.
+3. After successfully connecting to the Stingray access point, open your web browser and enter your device's IP address into the address bar.
+4. Provide the SSID and password for a Wi-Fi network to establish internet connectivity.
+
+> [!Tip] 
+> For optimal performance, connect your Stingray to a Wi-Fi network with fewer connected devices, such as a smartphone's hotspot. This can help minimize potential network congestion.
+
 # Blink Program
 Copy and paste this code into the [Stingray Browser Compiler](http://24.206.15.96:8080/stingrayOTACompiler/).
 ```c++
