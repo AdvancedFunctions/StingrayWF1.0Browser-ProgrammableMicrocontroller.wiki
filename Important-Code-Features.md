@@ -1,4 +1,4 @@
-## Preventing Bricking On Upload
+## Preventing Bricking On Firmware Update
 
 ### What causes bricking?
 
