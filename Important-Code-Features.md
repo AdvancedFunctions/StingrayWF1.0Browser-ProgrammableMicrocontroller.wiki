@@ -8,4 +8,11 @@ The charge switch is turned to the on position the instant the new sketch is wri
 > * _current sketch_ means, the firmware (one can think of this as the Stingray's operating system) that is currently powering the microcontroller.
 > * _the instant the new sketch is writing over the current sketch_ means the, **approximate two seconds** window after the on board LED flashes **once quickly**.
 ### How was this problem solved?
-
+1. The following code in the OTA Default Program, 
+```c++
+ESPhttpUpdate.update(client, "http://24.206.15.96:8080/" + deviceName + "/" + deviceName + ".ino.bin");
+```
+was changed to
+```c++
+ESPhttpUpdate.update(client, "http://24.206.15.96:8080/" + deviceName + "/" + deviceName + ".ino.bin",true);
+```
