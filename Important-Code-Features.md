@@ -2,4 +2,7 @@
 ## Preventing Bricking On Upload
 ### What causes bricking?
 The charge switch is turned to the on position the instant the new sketch is writing over the current sketch.  
-Note Definitions.
+> [!Note]
+> * _bricking_ means, the Stingray no longer is able to be programmed over-the-air (OTA).
+> * _new sketch_ means, the .bin files that were compiled in the cloud to become the new firmware on the microcontroller.
+> * _current sketch_ means, the firmware (one can think of this as the Stingray's operating system) that is currently powering the microcontroller.
