@@ -1,5 +1,3 @@
-# Important Code Features
-
 ## Preventing Bricking On Upload
 
 ### What causes bricking?
