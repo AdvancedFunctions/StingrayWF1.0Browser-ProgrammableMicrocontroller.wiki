@@ -17,4 +17,4 @@ was changed to
 ESPhttpUpdate.update(client, "http://24.206.15.96:8080/" + deviceName + "/" + deviceName + ".ino.bin",true);
 ```
 > [!Note]
-> The addition of <true> causes there to be no time _during the time the new sketch is writing over the current sketch_.  There is no on board LEd flashing light in this case, and the code immediately starts to run.  There is also no garbage text that is printed in the Arduino Terminal.
+> The addition of 'true' causes there to be no time _during the time the new sketch is writing over the current sketch_.  There is no on board LEd flashing light in this case, and the code immediately starts to run.  There is also no garbage text that is printed in the Arduino Terminal.
