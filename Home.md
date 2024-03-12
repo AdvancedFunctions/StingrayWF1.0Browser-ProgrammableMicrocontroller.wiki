@@ -32,7 +32,7 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 3. Create or change a program using block coding, or paste or write code that would have been written for Arduino Sketch.
 4. Click the checkbox to set the mode of upload. 
 > [!IMPORTANT]
-> The code 'freezes' for the first every 10 seconds to poll for updates once the microctontroller has been switched on.
+> The code "freezes" for the first 10 seconds to poll for updates once the microcontroller has been switched on.
 5. Click 'Compile and Upload'.
 > [!Note]
 > If the code is incorrect, it will not compile.
