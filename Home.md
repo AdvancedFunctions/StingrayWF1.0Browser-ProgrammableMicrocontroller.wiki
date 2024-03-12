@@ -29,14 +29,16 @@ will configure the 'Device ID' as `192.168.4.12` and set the homepage of the Sti
 ## Programming the microcontroller
 1. Go to the [Stingray Browser Compiler](http://24.206.15.96:8080/stingrayOTACompiler/).
 2. Enter the provided IP address of the Stingray in 'Device ID'.
-3. Paste or write code that would have been written for Arduino Sketch.
+3. Create or change a program using block coding, or paste or write code that would have been written for Arduino Sketch.
 4. Click the checkbox to set the mode of upload. 
 > [!IMPORTANT]
-> On automatic upload, the code 'freezes' every 5 seconds to poll for updates.
+> The code 'freezes' for the first every 10 seconds to poll for updates once the microctontroller has been switched on.
 5. Click 'Compile and Upload'.
-6. A status will count down 10 seconds indicating that an attempt is being made to compile the code. 
-> [!WARNING]
+> [!Note]
 > If the code is incorrect, it will not compile.
+6. A status will show the progress of compiling and burning the code onto the microcontroller in the output console. It will display "Approximate loading time remaining: %
+> [!WARNING]
+> Never switch the charge switch until the 'Approximate loading time remaining' reaches 0%. Doing so may cause the firmware to crash, which would require uploading the firmware again.
 7. A rapidly flashing blue light on the Stingray indicates that the Stingray will attempt to begin requesting this compiled file. Note: once a file is found, the blue light will stop flashing, and it will take about 20 seconds for the new program to be burnt onto the microcontroller.
 > [!IMPORTANT]
 > If the compiled file is not uploading, you may need to refresh the 'Stingray Browser Compiler' page and try again.
